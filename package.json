@@ -1,0 +1,23 @@
+{
+  "name": "reachinbox-onebox",
+  "version": "1.0.0",
+  "main": "dist/server.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node dist/server.js",
+    "build": "tsc",
+    "dev": "ts-node-dev src/server.ts"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^7.6.0",
+    "@elastic/elasticsearch": "^8.14.0",
+    "dotenv": "^16.4.1",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node-dev": "^2.0.0"
+  }
+}
