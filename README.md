@@ -21,10 +21,10 @@ docker-compose up --build
 2. Create Web Service in Render
 3. Add environment variables:
    - PORT=8080
-   - MONGO_URI=<your MongoDB URL>
-   - ELASTIC_URL=<your Elastic Cloud URL>
+   - MONGO_URI=mongodb+srv://kumudab03_db_user:TgtBt1cVMwSW7A7I@cluster0.nuqr3lw.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0
+   - ELASTIC_URL=https://reachinbox-onebox-3ed774.es.us-east-2.aws.elastic-cloud.com
    - ELASTIC_USERNAME=elastic
-   - ELASTIC_PASSWORD=<your password>
+   - ELASTIC_PASSWORD=R38ERAedE76pB8XNIKwIYO9b
    - JWT_SECRET=mysecretkey
 4. Deploy 🚀
 
